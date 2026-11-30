@@ -6,6 +6,12 @@ Created by Charlie Sheng ([@brownkuns](https://x.com/brownkuns) on X, [GitHub](h
 
 Sources for the 14-day core: Lauren Tan's (@poteto) X posts (Oct–Nov 2026), her X article *Automate Anything with Grok Bot*, and her AI Engineer CODE 2026 talk *All Code Is Slop (Except Mine)*. Week 3 sources are linked in each lesson.
 
+## The idea
+
+This course is for you to learn, not for your bot. Don't hand the lessons to your bot and ask for a summary. Read each one yourself, try the five-minute challenge, and change how you work. Your bot is the teacher here, not the student.
+
+Every course is different. Your bot knows your work, your tools, and your other bots, so it rewrites the examples and challenges around them. Two people can take the same 14 days and get two different courses.
+
 ## What's in here
 
 | File | What it is |
