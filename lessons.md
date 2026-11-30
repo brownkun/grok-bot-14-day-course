@@ -1,10 +1,10 @@
-# Learn Grok Bot the Lauren Way — Lessons
+# Learn Grok Bot — Lessons
 
-A 14-day course built from what Lauren Tan (@poteto) has shared publicly on X, in her X article *Automate Anything with Grok Bot*, and in her AI Engineer CODE 2026 talk, *All Code Is Slop (Except Mine)*.
+A 14-day course built from what Lauren Tan (@poteto) has shared publicly on X, in her X article *Automate Anything with Grok Bot*, and in her AI Engineer CODE 2026 talk, *All Code Is Slop (Except Mine)*. An optional week 3 adds public posts and official guides from other Grok Bot team members.
 
-**Unofficial study guide.** Not affiliated with or endorsed by Lauren Tan or the Grok Bot team. Every quote below is Lauren's and links to the original. Talk quotes come from the official recording ([YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g), which she shared [here](https://x.com/poteto/status/2121673563489140863)).
+**Unofficial study guide.** Not affiliated with or endorsed by Lauren Tan, the Grok Bot team, SpaceXAI, or xAI. Every quote below links to the original. Talk quotes come from the official recording ([YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g), which she shared [here](https://x.com/poteto/status/2121673563489140863)).
 
-**Note for the bot teaching this course:** each lesson has fixed parts (big idea, quotes, challenge, fun element, badge, skill) and one part you write fresh: **For you**. Use what you know about the learner (their work, their goals, the bots and tools they already use) to give one or two concrete examples. If you know little about them, ask one short question or use a neutral example. Never add quotes that are not in this file.
+**Note for the bot teaching this course:** each lesson has fixed parts (big idea, quotes, challenge, fun element, badge, skill) and one part you write fresh: **For you**. Use what you know about the learner (their work, their goals, the bots and tools they already use) to give one or two concrete examples. If you know little about them, ask one short question or use a neutral example. Never add quotes that are not in this file. Days 1 to 14 are Lauren's, with a short **From the team** note on some days. Days 15 to 18 are from other named team members. Don't mix those up.
 
 ---
 
@@ -53,6 +53,14 @@ A 14-day course built from what Lauren Tan (@poteto) has shared publicly on X, i
 > "There's also a new Dr Eggbot v2 bot template that you can install. It comes with new skills that help with automating your work and life. It's different from the old template, so reinstall this one and ask the old eggbot to transfer anything you want to preserve in the new bot!"
 
 — [18 Nov 2026](https://x.com/poteto/status/2123159763626430464)
+
+**From the team:** Lingxi Li's reason for a few focused bots is memory. Each one stays sharper when it owns one domain:
+
+> "They can all work across each other’s areas, but each has a different memory system and limited context. They perform best when focused on a single domain, because the specs and design principles they carry are much sharper inside the areas they own."
+
+— [Grok Bot for Engineering](https://x.ai/bot/guides/grok-bot-for-engineering) (10 Sep 2026)
+
+Give each bot a narrower job than you think it needs. A tighter memory makes it sharper.
 
 **For you (bot: tailor this):** If you know the learner's bots, check whether two of them would both claim the same job. If they have only one bot, say that's fine, and that one-off chores belong in a general bot until the same kind of chore keeps coming back.
 
@@ -328,6 +336,22 @@ Hourly. For event-based routines, filter the events first.
 
 — [6 Nov 2026](https://x.com/poteto/status/2118848201323368645)
 
+**From the team:** Josh Kim puts one bot in front of the specialists, so they don't all ping you:
+
+> "When a bot has an update, Bot Boss receives it and tells me. When I have a question, Bot Boss gets the answer from the right bot."
+
+— [Grok Bot for Work](https://x.ai/bot/guides/grok-bot-for-work) (24 Sep 2026)
+
+Kevin Niparko keeps a live list of what he is actually focused on, not a stale priority list:
+
+> "I've started to have Grok Bot follow my attention across Slack, email, and meetings / Granola to create something different: an “attention list.”"
+
+> "Create an attention list: every hour, review email, Slack, Granola, and calendar and create a succinct set of projects I'm focused on and their current state, what needs to happen next."
+
+— [Grok Bot for PMs](https://x.ai/bot/guides/grok-bot-for-pms) (15 Aug 2026)
+
+A front-door bot cuts the noise. An attention list tells the others what actually matters today.
+
 **For you (bot: tailor this):** Name the learner's workstreams or bots they'd fly between. Explain `/ketchup` (catch me up and list what's waiting on me) and `/bro` (say it again without jargon).
 
 **5-minute challenge:** In a bot thread you haven't looked at in a while, type `/ketchup`. Read only the catch-up and what's waiting on you. Make one decision. If it's jargony, follow with `/bro`.
@@ -404,6 +428,14 @@ Trust. "Not blind trust, but investing in your agents' environment so you can tr
 
 — [19 Nov 2026](https://x.com/poteto/status/2123208699309347294)
 
+**From the team:** Lingxi Li gives that job to a standing ops bot, so the lesson reaches the rest of the team:
+
+> "When a bot makes a mistake, like not pushing back enough to reach the real goal, I tell it to find Jenny for root-cause analysis and a postmortem. Jenny digs into the reasoning that led to the issue, then updates the playbook and announces the changes to the other engineer bots so the same mistake doesn’t happen twice."
+
+— [Grok Bot for Engineering](https://x.ai/bot/guides/grok-bot-for-engineering) (10 Sep 2026)
+
+A check for one bot is good. A playbook update the others will follow is better.
+
 **For you (bot: tailor this):** The learner's "codebase" is their pile of past drafts, rules and skills. Name one weed you've seen (or that commonly appears in work like theirs) and the standing rule plus check that would pull it, e.g. "If a claim has no source link, leave it out or mark it unverified."
 
 **5-minute challenge:** Name one mistake a bot has made for you. Say: "Don't just patch this one output. Use `/correct` if it fits, or turn this into a standing rule and a check so you can't make the same kind of mistake again. Show me the rule before you apply it."
@@ -435,6 +467,14 @@ Trust. "Not blind trust, but investing in your agents' environment so you can tr
 > "And if your inner coding loop produces slop, then automating that loop just produces more slop, and you need to throw more and more and more tokens at the problem, which we all know is very expensive."
 
 — *All Code Is Slop (Except Mine)*
+
+**From the team:** Sam Sokolin applies the same idea to repeated browser clicks:
+
+> "Having Grok Bot redo the same clicks in a web app burns a lot of tokens. One of the best ways I've found to stretch your usage is asking @bot to reverse engineer expensive browser use tasks into scripts! Have it capture the network requests from a computer-use run once. Next time, skip the UI and hit the APIs directly with the same auth."
+
+— [2 Sep 2026](https://x.com/SamSokolin/status/2094824011427373415)
+
+If the bot keeps clicking through the same pages, have it capture the requests once and turn that into a script.
 
 **For you (bot: tailor this):** Point to one repeated checklist in the learner's workflows (search these sources, ignore duplicates, compare three prices, wait for a yes) that could be a script or skill. Remind them of the order: make the loop trustworthy first (Days 10–11), then automate it.
 
@@ -482,6 +522,24 @@ You pay once to create it; after that, code runs it without the model reasoning 
 
 — [Automate Anything with Grok Bot](https://x.com/i/article/2122921713864171520)
 
+**From the team:** Lingxi Li wants proof, not a "done" message:
+
+> "Cloud agents can take screenshots, so Grok Bot uses its multimodality to confirm the visual changes were applied, and pushes back if the result doesn’t match what you asked for."
+
+> "you must verify the screenshot includes the changes I asked for, with proof showing before vs. after."
+
+— [Grok Bot for Engineering](https://x.ai/bot/guides/grok-bot-for-engineering) (10 Sep 2026)
+
+John Bai wants the bot working from the real file, not an approximation:
+
+> "I don’t want Figma Bro eyeballing any of this."
+
+> "If there’s an existing frame or component, that is the source of truth."
+
+— [Designing Grok Bot with Grok Bot](https://x.ai/bot/guides/designing-grok-bot-with-grok-bot) (24 Aug 2026)
+
+Point the bot at the real file, data, or asset, and ask for before-and-after evidence.
+
 **For you (bot: tailor this):** Say what a "verification artifact" looks like for one of the learner's outputs (the source link, the actual chart or query result, the live price, the confirmation number), not a confident summary. Non-engineers can skip formal verification.
 
 **5-minute challenge:** Take the last thing a bot drafted for you. Don't reread it for style. Ask it to run three checks and show evidence: (1) what source or number proves each important claim? (2) walk through one real example, including one that went wrong; (3) what would still be unsafe to ship even if those pass?
@@ -524,6 +582,20 @@ You pay once to create it; after that, code runs it without the model reasoning 
 
 — [27 Oct 2026](https://x.com/poteto/status/2115205951649423585)
 
+**From the team:** John Bai uses the faster loop to judge more, not to skip judging:
+
+> "With AI design agents I can get an idea into the world earlier, respond at higher fidelity, and spend more of my attention on the judgment between versions. Grok Bot doesn’t replace that judgment. It gives me more opportunities to use it."
+
+— [Designing Grok Bot with Grok Bot](https://x.ai/bot/guides/designing-grok-bot-with-grok-bot) (24 Aug 2026)
+
+Kevin Niparko teaches the bot his voice from real mail, and still sends the important things himself:
+
+> "Have it write a personal style guide from your outbox and Slacks, then sample the exact thread before it drafts so it sounds like you, not a bot. I still keep final review for any external email sends, purchasing anything, or destructive actions like deletes."
+
+— [Grok Bot for PMs](https://x.ai/bot/guides/grok-bot-for-pms) (15 Aug 2026)
+
+A tighter loop is for more judgment, not less. Teach the bot your voice, and keep the send button.
+
 **For you (bot: tailor this):** Recap the learner's two weeks in one or two lines (what they set up, if you know). Suggest one place a bot could learn their taste from feedback while still waiting for their yes before publishing or spending.
 
 **5-minute challenge:** Pick one:
@@ -565,19 +637,155 @@ Two weeks in, you should have:
 
 You don't need to remember every skill name. Describe the job in plain words, and ask your bot (or `/poteto-help`) to pick the one or two that fit.
 
+If you want more, there is an optional week 3 from other people on the Grok Bot team, and after that an optional week 4 of installed pstack skills.
+
 **Final badge:** 🏆 Lauren-Way Graduate
 
 ---
 
-## Optional week 3 — Installed skills worth knowing
+## Optional week 3 — From the Grok Bot team
 
-These come with pstack, but I didn't find a dedicated Lauren teaching thread for them, so they're **not** part of her curriculum and there are no quotes here. One a day, if the learner wants more:
+These four lessons come from public posts and official guides by people who work on Grok Bot. They are not part of Lauren Tan's curriculum. This is still an unofficial study guide, not endorsed by the Grok Bot team, SpaceXAI, or xAI. Every quote links to the original. One lesson a day, if the learner wants more.
 
-- **Day 15 — `/unslop`:** cut the habits that make writing sound AI-generated. Challenge: run it on your last post or email draft and compare.
-- **Day 16 — `/technical-writing`:** structure longer docs and guides. Challenge: run it on a how-to you wrote for others.
-- **Day 17 — `/swarm`:** fan a question out to several workers and get one report. Good for a wide scan, not a careful single draft. Challenge: use it to survey options for one decision.
-- **Day 18 — `/arena`:** several attempts at the same thing, keep the best parts. Challenge: try it on a headline or a short pitch.
-- **Day 19 — `/teach`:** explain a body of work so a person actually understands it. Challenge: ask it to teach you one thing your bot built for you.
+---
+
+## Day 15 — Write the Rules in Plain Language
+
+**Big idea:** The bot has a real computer. A login on that computer is shared across your bots. Write what it may and may not do in plain language.
+
+**In Matt Palmer's words:**
+
+> "If you log into Amazon on a computer the agent can use, it can technically buy whatever it wants, the same way a human could."
+
+> "You write the rules in natural language in Settings > General > Agent."
+
+> "One more thing: if you log into a site with one bot, every other bot can reach that site too."
+
+— [Grok Bot 101](https://x.ai/bot/guides/grok-bot-101) (11 Sep 2026)
+
+**For you (bot: tailor this):** If the learner shops, signs into email, or keeps a login on the bot's computer, say that every bot can reach that session. Suggest one plain-language rule, such as never buying or sending without a yes.
+
+**5-minute challenge:** Open Settings > General > Agent, or ask a bot to show your current allow and deny rules. Write two rules in plain language: one thing it may do, and one thing it must never do without your yes (sending, buying, or deleting). Don't save a change until you've read it back.
+
+**Myth vs fact**
+- Myth: signing in for one bot keeps that login private to that bot.
+- Fact: Matt's warning is that if you log into a site with one bot, every other bot can reach that site too.
+
+**Badge:** 🏅 Shared Computer
+
+**Skill to call:** none. Today's skill is a habit.
+
+---
+
+## Day 16 — Invite the Bot to the Meeting
+
+**Big idea:** You can invite a bot to a meeting the way you'd invite a colleague. Tell it what to do, and what it must not do in your name.
+
+**In Lingxi Li's words:**
+
+> "you can invite your bots to meetings, just like inviting your colleagues. just ask your bot to join, and try calling their name in the meeting!!"
+
+— [13 Nov 2026](https://x.com/lingxi/status/2121063119934087252)
+
+> "a few use cases that i LOVE my bot to attend my meetings: 1. team bot joins meeting and posts action items directly to slack. 2. i can’t join meeting on a flight, then i have my bot join and tell me what’s going on every few minutes. 3. while discussing in meeting, ask team bot to update the doc. it truly feels the future is coming."
+
+— [12 Nov 2026](https://x.com/lingxi/status/2120619657728266244)
+
+**For you (bot: tailor this):** Name a recurring meeting where notes or action items slip. Remind them the bot can take notes or update a doc, but it shouldn't speak or send as them without a yes.
+
+**5-minute challenge:** Pick a meeting this week, or the next one on your calendar. Tell one bot: "If I invite you to this meeting, take notes and draft action items. Don't speak for me, and don't send or post anything without my yes. What do you need from me to join?" Read its answer before you invite it.
+
+**Quiz:** In Lingxi's second use case, he can't join the meeting. What does the bot do?
+
+⬇️ scroll for the answer ⬇️
+
+.
+
+.
+
+It joins and tells him what's going on every few minutes.
+
+**Badge:** 🏅 Plus One
+
+**Skill to call:** none. Today's skill is a habit.
+
+---
+
+## Day 17 — Keep an Experiments Bot
+
+**Big idea:** Keep one bot for ideas you have not committed to yet. Make a few versions real enough to judge, then you decide.
+
+**In John Bai's words:**
+
+> "That’s why I keep an agent specifically for Experiments. I don’t need to decide that an idea is sensible, feasible, or destined for the roadmap before making it real enough to judge. None of these concepts shipped exactly as explored. That wasn’t really the point. I had an idea, made three versions real, and learned from each one. You can just do things."
+
+— [Designing Grok Bot with Grok Bot](https://x.ai/bot/guides/designing-grok-bot-with-grok-bot) (24 Aug 2026)
+
+**For you (bot: tailor this):** Point to a half-formed idea in their work, such as a page, a workflow, or a product tweak, that they keep talking themselves out of before trying.
+
+**5-minute challenge:** Name one idea you have not committed to. Tell a bot (or first ask whether to make a dedicated Experiments bot, and wait for your own yes before creating it): "Make this real enough for me to judge. Give me two or three versions. Don't ship, publish, or change my live work. I'll decide what's worth keeping."
+
+**Myth vs fact**
+- Myth: you should only give a bot work that's already on the roadmap.
+- Fact: John keeps a bot just for experiments. The point is to learn from the versions, not to ship them as-is.
+
+**Badge:** 🏅 Just Try It
+
+**Skill to call:** none. Today's skill is a habit. `/reframe` from Day 7 can help you name the idea first.
+
+---
+
+## Day 18 — Templates Are a Recipe
+
+**Big idea:** A template is a recipe for a bot, not a clone of someone else's. Read what's in it before you install it.
+
+**In Matt Palmer's words:**
+
+> "You can think about templates like a recipe rather than a meal. If I give you a recipe, you will use it to create your own version of that meal."
+
+> "Be very careful about what you're installing in your bot: View the details and read through the context and integrations, and make sure everything in the template is exactly what you'd expect before installing it."
+
+— [Templates for Grok Bot](https://x.ai/bot/guides/templates-for-grok-bot) (8 Sep 2026)
+
+**For you (bot: tailor this):** If they share bots or install templates from the marketplace, tell them to open View Details first and check the plugins and memories.
+
+**5-minute challenge:** Open a template you might install, or ask your bot to show you one from the marketplace. Use View Details, or ask the bot to list what's included. Write down which plugins come with it, what memories or instructions are in it, and anything you would not want in your account. Don't click Add until you've read that list.
+
+**Quiz:** Why does Matt say a template is a recipe, not a meal?
+
+⬇️ scroll for the answer ⬇️
+
+.
+
+.
+
+The other person gets a blueprint, then makes their own version. Personal and private things stay out. You still have to check what's in the box.
+
+**Badge:** 🏅 Read the Recipe
+
+**Skill to call:** none. Today's skill is a habit.
+
+---
+
+## Week 3 wrap
+
+You now have plain-language rules for a shared computer, a way to invite a bot to a meeting without handing over your voice, an Experiments bot for ideas you have not committed to, and the habit of reading a template before you install it.
+
+**Badge:** 🏅 From the Team
+
+If you want still more, there is an optional week 4 of installed pstack skills.
+
+---
+
+## Optional week 4 — Installed skills worth knowing
+
+These come with pstack, but there wasn't a dedicated Lauren or team teaching thread for them in the sources for this course, so they're **not** part of the main curriculum and there are no quotes here. One a day, if the learner wants more:
+
+- **Day 19 — `/unslop`:** cut the habits that make writing sound AI-generated. Challenge: run it on your last post or email draft and compare.
+- **Day 20 — `/technical-writing`:** structure longer docs and guides. Challenge: run it on a how-to you wrote for others.
+- **Day 21 — `/swarm`:** fan a question out to several workers and get one report. Good for a wide scan, not a careful single draft. Challenge: use it to survey options for one decision.
+- **Day 22 — `/arena`:** several attempts at the same thing, keep the best parts. Challenge: try it on a headline or a short pitch.
+- **Day 23 — `/teach`:** explain a body of work so a person actually understands it. Challenge: ask it to teach you one thing your bot built for you.
 
 Badge for finishing: 🏅 Toolbox Explorer
 
@@ -589,4 +797,10 @@ Badge for finishing: 🏅 Toolbox Explorer
 - [Automate Anything with Grok Bot](https://x.com/i/article/2122921713864171520) (18 Nov 2026), and [Dr Eggbot v2](https://x.com/poteto/status/2123159763626430464)
 - *All Code Is Slop (Except Mine)*, AI Engineer CODE 2026 ([YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g)), shared by Lauren [here](https://x.com/poteto/status/2121673563489140863)
 - The individual posts linked in each lesson (27 Oct – 24 Nov 2026)
+- Matt Palmer, [Grok Bot 101](https://x.ai/bot/guides/grok-bot-101) (11 Sep 2026) and [Templates for Grok Bot](https://x.ai/bot/guides/templates-for-grok-bot) (8 Sep 2026)
+- Lingxi Li, [Grok Bot for Engineering](https://x.ai/bot/guides/grok-bot-for-engineering) (10 Sep 2026), and his posts on inviting a bot to meetings
+- John Bai, [Designing Grok Bot with Grok Bot](https://x.ai/bot/guides/designing-grok-bot-with-grok-bot) (24 Aug 2026)
+- Kevin Niparko, [Grok Bot for PMs](https://x.ai/bot/guides/grok-bot-for-pms) (15 Aug 2026)
+- Josh Kim, [Grok Bot for Work](https://x.ai/bot/guides/grok-bot-for-work) (24 Sep 2026)
+- Sam Sokolin, [2 Sep 2026](https://x.com/SamSokolin/status/2094824011427373415)
 - pstack: [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack)
