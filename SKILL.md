@@ -24,13 +24,13 @@ When the learner says "start the Grok Bot course" (or similar):
 
 ## Progress state
 
-Keep a small state file in your own workspace, e.g. `grok-bot-course/progress.json`:
+Keep a small state file in the workspace at `grok-bot-course/progress.json`, not inside the skill folder:
 
 ```json
 { "current_day": 3, "completed": [1, 2], "badges": ["Teammate, Not Chatbox", "Quality over Headcount"], "routine": "none", "updated": "YYYY-MM-DD" }
 ```
 
-Update it after each lesson. When they say they did a challenge, mark the badge as earned. Store nothing else about them here.
+`current_day` is the next lesson to deliver. After delivering Day N, set `current_day` to N+1 and add N to `completed`. Award badges only when the learner says they did the challenge. Store nothing else about them here.
 
 ## Delivering a lesson
 

@@ -18,11 +18,13 @@ Sources: her X posts (Oct–Nov 2026), her X article *Automate Anything with Gro
 
 ## Install
 
+Save both files in one skill folder named `grok-bot-course-lauren-tan`, with `SKILL.md` as the skill file and `lessons.md` beside it. The course will not work if only `SKILL.md` is saved.
+
 **Easiest:** paste the contents of `prompt.txt` into your Grok Bot.
 
-**Or tell your bot:** "Install the skill from https://github.com/brownkun/grok-bot-14-day-course. Save `SKILL.md` and `lessons.md` together as a skill called `grok-bot-course-lauren-tan`."
+**Or tell your bot:** "Install the skill from https://github.com/brownkun/grok-bot-14-day-course. Save both files in one skill folder named `grok-bot-course-lauren-tan`, with `SKILL.md` as the skill file and `lessons.md` beside it. The course will not work if only `SKILL.md` is saved."
 
-**Or by hand:** add `SKILL.md` and `lessons.md` to your bot's skills, in the same folder.
+**Or by hand:** download `SKILL.md` and `lessons.md` into that folder.
 
 Several lessons use pstack skills (`/in-your-own-words`, `/reframe`, `/sharpen`, `/ketchup`, `/bro`, `/correct`, `/automate-me`, `/poteto-help`). If you don't have pstack yet, ask your bot to help you install it: [github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack).
 
