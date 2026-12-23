@@ -258,6 +258,22 @@ She learned it making a music video with zero music vocabulary:
 
 — [8 Nov 2026](https://x.com/poteto/status/2119313621188849806)
 
+**From the team:** On the Latent Space podcast, Lauren said the hard part has moved. Models can produce good work by default, so what limits you now is intent, whether the bot understands what you want:
+
+> "the bottleneck has really become intent"
+
+— Lauren Tan, [Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) (3 Dec 2026), shared by Lauren [here](https://x.com/poteto/status/2128726142148628828)
+
+Matt Palmer added that you still have to learn the words for what you want, whether the job is music, code, or video. He said you learn those terms by talking with the agents.
+
+Lingxi Li gave a warning sign for when you haven't learned them yet:
+
+> "if you need to steer your agents repeatedly, slow down. you probably don't know what you want yet."
+
+— [7 Dec 2026](https://x.com/lingxi/status/2129851942138785988)
+
+If you keep correcting the bot, stop and work out what you want before you send it off again.
+
 **For you (bot: tailor this):** Pick one fuzzy request from the learner's world (a chart, a design, a campaign, a process change) and show what `/reframe` might name and what `/sharpen` might add.
 
 **5-minute challenge:** Take one request you've struggled to put into words. Tell your bot: "I lack the vocabulary to describe what I want. First `/reframe`, then `/sharpen`, then `/in-your-own-words` so I can check you understood. Don't start the work yet."
@@ -436,6 +452,20 @@ Trust. "Not blind trust, but investing in your agents' environment so you can tr
 
 A check for one bot is good. A playbook update the others will follow is better.
 
+Lauren later introduced samwise, a bot that gardens on a regular routine instead of waiting for a mistake:
+
+> "he'll set you up with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents, and uses pstack under the hood"
+
+— [5 Dec 2026](https://x.com/poteto/status/2129302748898484386), [samwise](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP)
+
+She also shared a quick cue for when you catch yourself fixing the same kind of mistake:
+
+> "whenever you find yourself correcting your agent, tell it to "shift left""
+
+— [20 Dec 2026](https://x.com/poteto/status/2134680206749352047)
+
+You can garden the same way. Set a regular time to look for weeds in your bots' drafts, rules, and skills, and move each check earlier so the mistake gets caught before it reaches you.
+
 **For you (bot: tailor this):** The learner's "codebase" is their pile of past drafts, rules and skills. Name one weed you've seen (or that commonly appears in work like theirs) and the standing rule plus check that would pull it, e.g. "If a claim has no source link, leave it out or mark it unverified."
 
 **5-minute challenge:** Name one mistake a bot has made for you. Say: "Don't just patch this one output. Use `/correct` if it fits, or turn this into a standing rule and a check so you can't make the same kind of mistake again. Show me the rule before you apply it."
@@ -467,6 +497,16 @@ A check for one bot is good. A playbook update the others will follow is better.
 > "And if your inner coding loop produces slop, then automating that loop just produces more slop, and you need to throw more and more and more tokens at the problem, which we all know is very expensive."
 
 — *All Code Is Slop (Except Mine)*
+
+She later said the same about text written for bots, such as skills, rules, and long docs:
+
+> "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability"
+
+> "much better to make it obvious in code so no text is needed"
+
+— [3 Dec 2026](https://x.com/poteto/status/2128593148456898836)
+
+If a check can enforce a rule, put the rule in code and remove the text. Keep only the judgment a check cannot catch. She shared a prompt for auditing that text in a [follow-up post](https://x.com/poteto/status/2128595523787431957).
 
 **From the team:** Sam Sokolin applies the same idea to repeated browser clicks:
 
@@ -796,7 +836,7 @@ Badge for finishing: 🏅 Toolbox Explorer
 - [Short Grok Bot guide](https://x.com/poteto/status/2116576229319233596) and [more tips](https://x.com/poteto/status/2116580481236115933) (31 Oct 2026)
 - [Automate Anything with Grok Bot](https://x.com/i/article/2122921713864171520) (18 Nov 2026), and [Dr Eggbot v2](https://x.com/poteto/status/2123159763626430464)
 - *All Code Is Slop (Except Mine)*, AI Engineer CODE 2026 ([YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g)), shared by Lauren [here](https://x.com/poteto/status/2121673563489140863)
-- The individual posts linked in each lesson (27 Oct – 24 Nov 2026)
+- The individual posts linked in each lesson (27 Oct – 20 Dec 2026)
 - Matt Palmer, [Grok Bot 101](https://x.ai/bot/guides/grok-bot-101) (11 Sep 2026) and [Templates for Grok Bot](https://x.ai/bot/guides/templates-for-grok-bot) (8 Sep 2026)
 - Lingxi Li, [Grok Bot for Engineering](https://x.ai/bot/guides/grok-bot-for-engineering) (10 Sep 2026), and his posts on inviting a bot to meetings
 - John Bai, [Designing Grok Bot with Grok Bot](https://x.ai/bot/guides/designing-grok-bot-with-grok-bot) (24 Aug 2026)
